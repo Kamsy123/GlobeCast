@@ -63,7 +63,8 @@ I also had the opportunity to learn about React and Vite, which were new technol
 Overall, this experience helped me improve my teamwork, communication, time management, and problem-solving skills. I also gained experience collaborating with other students on a technical project using GitHub.
 
 ## Video Demonstration
-
+In this video, I demonstrate how GlobeCast works, including its interactive world map and actor profiles. I also discuss the technologies used, my personal contribution, and what I learned during SparkHacks 2026.
+[Watch the GlobeCast Video Demonstration](https://youtu.be/qNNq_pd-X-0)
 Coming soon.
 
 ## Original Project Repository
