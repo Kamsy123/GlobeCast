@@ -23,7 +23,13 @@ The website features a landing page, an interactive world map, and individual ac
 
 ## My Contributions
 
-[Describe the specific features or tasks you personally worked on during the hackathon.]
+## My Contributions
+
+My main contribution to GlobeCast was creating a Word document that described how the project works and the different technologies and software tools used during its development.
+
+The document explained the purpose of GlobeCast, its functionality, and how the different components of the website work together.
+
+Through this task, I gained experience in technical documentation and communicating technical information in a clear and organized manner. I also had the opportunity to learn about React and Vite during the hackathon.
 
 ## Challenges and Development Process
 
