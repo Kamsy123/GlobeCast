@@ -43,13 +43,10 @@ The landing page welcomes users to GlobeCast. Users can click the START button t
 
 The world map allows users to explore different countries and access individual actor profiles.
 
-![Interactive World Map](map.png)
-
 ### Actor Profile
 
 The actor profile page provides information about an actor's background and career.
 
-![Actor Profile](actor-profile.png)
 
 ## What I Learned
 
